@@ -1,0 +1,73 @@
+{
+  "project": "QSET",
+  "version": "0.1.0",
+  "algorithm": "SHA-256",
+  "generated_at_utc": "2026-12-05T11:36:03.164799+00:00",
+  "files": [
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug_report.md",
+      "size_bytes": 476,
+      "sha256": "31a7f1fe23d1db792c58e46cff0e337195c61db6eaba42d4592ced34d1d1853c"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/feature_request.md",
+      "size_bytes": 432,
+      "sha256": "35813333650b6ac2673dbadaf83fddf110c7137e26741ce276daa4b29addcbab"
+    },
+    {
+      "path": ".github/PULL_REQUEST_TEMPLATE/pull_request_template.md",
+      "size_bytes": 844,
+      "sha256": "b35665b0536f903db85b21a07b286e3187163613b8130e07c5ab2f295174f975"
+    },
+    {
+      "path": ".gitignore",
+      "size_bytes": 426,
+      "sha256": "4208edff145b21653e683f8be09605b97df90c77ed3ffd57f6a8b282b800d050"
+    },
+    {
+      "path": "CODE_OF_CONDUCT.md",
+      "size_bytes": 1046,
+      "sha256": "ca1a5162bd78df5bcf4ecdd69a56ca968b4ed5c499beb973585f4944452d7a5e"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "size_bytes": 1545,
+      "sha256": "52f8c330e7e77ab08db2ab3f91e849c693a988c0952940f2f47085127d72f705"
+    },
+    {
+      "path": "GITHUB_REPOSITORY_METADATA.json",
+      "size_bytes": 516,
+      "sha256": "adb7541730ad1b49cdfcfab039785aeb6daaabc9f7341ef480cc1834045fccf0"
+    },
+    {
+      "path": "LICENSE",
+      "size_bytes": 3870,
+      "sha256": "c58b42267803ae082a8041713cc6468040b16a99e859d818c2932bf3a84e0a90"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 2966,
+      "sha256": "f86307beb53a12727be1285e769b63292cb1bf80ce695f6fbb278fa60e0c22be"
+    },
+    {
+      "path": "SECURITY.md",
+      "size_bytes": 1116,
+      "sha256": "0a6a842b3db7dcea40811570b25fc3cc1118fd119b3d9936d3b65ff3021493e6"
+    },
+    {
+      "path": "community/COMMUNITY_GUIDELINES.md",
+      "size_bytes": 1142,
+      "sha256": "157a1eea35e143c916dae1e461e59ae0f95c18273648740fb2d168777415a702"
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "size_bytes": 1249,
+      "sha256": "be3929db64cd2dfc1082142098455e9f12033dfb0de4c2024843174736d79636"
+    },
+    {
+      "path": "tests/test_repo_scaffold.py",
+      "size_bytes": 90,
+      "sha256": "59f9d16aeeab73bbc4b8ddf2c0360f8777df118b09c1678777e10b8d1ad9007d"
+    }
+  ]
+}

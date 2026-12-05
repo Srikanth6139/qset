@@ -1,0 +1,11 @@
+test,status,details
+README,PASS,
+Contribution policy,PASS,
+Code of conduct,PASS,
+Security policy,PASS,
+Issue templates,PASS,
+Pull request template,PASS,
+Git ignore,PASS,
+GitHub metadata,PASS,
+Architecture documentation,PASS,
+License file,PASS,

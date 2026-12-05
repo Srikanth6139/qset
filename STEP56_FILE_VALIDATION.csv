@@ -1,0 +1,13 @@
+file,exists,non_empty
+README.md,True,True
+CONTRIBUTING.md,True,True
+CODE_OF_CONDUCT.md,True,True
+SECURITY.md,True,True
+.gitignore,True,True
+GITHUB_REPOSITORY_METADATA.json,True,True
+docs/ARCHITECTURE.md,True,True
+community/COMMUNITY_GUIDELINES.md,True,True
+.github/ISSUE_TEMPLATE/bug_report.md,True,True
+.github/ISSUE_TEMPLATE/feature_request.md,True,True
+.github/PULL_REQUEST_TEMPLATE/pull_request_template.md,True,True
+LICENSE,True,True
