@@ -85,7 +85,7 @@ initial development environment.
 Clone the repository:
 
 ```bash
-git clone [https://github.com/](https://github.com/)YOUR_GITHUB_USERNAME/qset.git
+git clone [https://github.com/](https://github.com/)Srikanth6139/qset.git
 cd qset
 ```
 

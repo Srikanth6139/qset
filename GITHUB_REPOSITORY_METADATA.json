@@ -1,7 +1,7 @@
 {
   "name": "qset",
   "description": "An experimental independent quantum programming language and software development platform.",
-  "homepage": "https://github.com/YOUR_GITHUB_USERNAME/qset",
+  "homepage": "https://github.com/Srikanth6139/qset",
   "private": true,
   "has_issues": true,
   "has_projects": true,
@@ -15,5 +15,5 @@
     "research"
   ],
   "license": "Apache-2.0",
-  "repository_url": "https://github.com/YOUR_GITHUB_USERNAME/qset"
+  "repository_url": "https://github.com/Srikanth6139/qset"
 }

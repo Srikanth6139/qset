@@ -14,7 +14,7 @@ GitHub issues.
 Contact the maintainers using the private security contact published
 in the repository.
 
-Current contact placeholder: YOUR_PUBLIC_PROJECT_EMAIL
+Current contact placeholder: gandhamsrikanth@example.com
 
 Replace this placeholder with a monitored security email address
 before public launch.
