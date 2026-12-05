@@ -2,7 +2,7 @@
   "project": "QSET",
   "version": "0.1.0",
   "algorithm": "SHA-256",
-  "generated_at_utc": "2026-12-05T11:36:03.164799+00:00",
+  "generated_at_utc": "2026-12-05T13:32:47.589880+00:00",
   "files": [
     {
       "path": ".github/ISSUE_TEMPLATE/bug_report.md",
@@ -36,23 +36,38 @@
     },
     {
       "path": "GITHUB_REPOSITORY_METADATA.json",
-      "size_bytes": 516,
-      "sha256": "adb7541730ad1b49cdfcfab039785aeb6daaabc9f7341ef480cc1834045fccf0"
+      "size_bytes": 500,
+      "sha256": "6f8142e5209fc6d016822dc8c8c63c38e39fb03ee514b7b99b4637a0a32b7c7e"
     },
     {
       "path": "LICENSE",
-      "size_bytes": 3870,
-      "sha256": "c58b42267803ae082a8041713cc6468040b16a99e859d818c2932bf3a84e0a90"
+      "size_bytes": 1075,
+      "sha256": "78708be41448c5bad974939251da5f1786eec56d32c56bf30b6eadd999c543af"
     },
     {
       "path": "README.md",
-      "size_bytes": 2966,
-      "sha256": "f86307beb53a12727be1285e769b63292cb1bf80ce695f6fbb278fa60e0c22be"
+      "size_bytes": 2958,
+      "sha256": "e65e4bd6c923b716dfee1357df6dc225409ecb89ce6e903a71f5ab850487e085"
     },
     {
       "path": "SECURITY.md",
-      "size_bytes": 1116,
-      "sha256": "0a6a842b3db7dcea40811570b25fc3cc1118fd119b3d9936d3b65ff3021493e6"
+      "size_bytes": 1118,
+      "sha256": "24c147fedd76b2c2a04390a1848cbf05f357b544a910118334e74eba0df5bb9c"
+    },
+    {
+      "path": "STEP56_FILE_VALIDATION.csv",
+      "size_bytes": 439,
+      "sha256": "51bcb35adbabe8ad624e961365f3a9773c5a268dfbf618db5cda6a3aebbcfcc0"
+    },
+    {
+      "path": "STEP56_REPORT.json",
+      "size_bytes": 1448,
+      "sha256": "ed3cbc86a3e9d01d0f50934db9a9327776563206db7b1c434112ba88bc38f4a7"
+    },
+    {
+      "path": "STEP56_TEST_RESULTS.csv",
+      "size_bytes": 244,
+      "sha256": "127940b9aef6e640622394d9b4351cb21ff47543b4e19097b88c2956a7402b42"
     },
     {
       "path": "community/COMMUNITY_GUIDELINES.md",
@@ -63,6 +78,41 @@
       "path": "docs/ARCHITECTURE.md",
       "size_bytes": 1249,
       "sha256": "be3929db64cd2dfc1082142098455e9f12033dfb0de4c2024843174736d79636"
+    },
+    {
+      "path": "qset/__init__.py",
+      "size_bytes": 297,
+      "sha256": "44e09fd37899346bddf5f6713dab7a0ee99df304f7ee149395c128b362d868bc"
+    },
+    {
+      "path": "qset/compiler_qir.py",
+      "size_bytes": 333,
+      "sha256": "b20e8340adf99d8c84579a19787c7bd3fa668398e8767fe275b3faeead423444"
+    },
+    {
+      "path": "qset/lexer_parser.py",
+      "size_bytes": 491,
+      "sha256": "731f140cf6d8a92e968433e67db9d42733348ab72fc3760ce43a3100b1addc4d"
+    },
+    {
+      "path": "qset/optimizer.py",
+      "size_bytes": 486,
+      "sha256": "a98a85454a032eb741b6910bc3abb807f83ed797c8b7782b7f9e3e6c3a839382"
+    },
+    {
+      "path": "qset/runtime.py",
+      "size_bytes": 712,
+      "sha256": "8ec10b82e8d958cb143c9d4071bf9ab6ae2a99a8d3d509a7aa55c2848b8ade7a"
+    },
+    {
+      "path": "qset/simulator.py",
+      "size_bytes": 1225,
+      "sha256": "9301f6374caa849278aec9cfd02c542c0ca63cb9733a9447308fc343f9c5edd5"
+    },
+    {
+      "path": "tests/test_qset_pipeline.py",
+      "size_bytes": 593,
+      "sha256": "9c838c6695dadc73ca64c2cffaf72ef3feb2f7cb8fa4466cf2b6d6a63f878ece"
     },
     {
       "path": "tests/test_repo_scaffold.py",
